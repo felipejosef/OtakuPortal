@@ -1,0 +1,75 @@
+.navbar {
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: var(--preto-secundario);
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--laranja-destaque);
+  text-decoration: none;
+}
+
+.navMenu {
+  display: flex;
+  list-style-type: none; 
+  gap: 1.5rem; 
+}
+
+.navMenu a {
+  color: var(--cinza-texto);
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent; 
+}
+
+.navMenu a.active,
+.navMenu a:hover {
+  color: var(--cinza-claro);
+  border-bottom-color: var(--laranja-destaque);
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
+}
+
+.navUser {
+  color: var(--cinza-claro);
+  margin-right: 0.5rem;
+}
+
+.navButton,
+.navButtonHome {
+  padding: 8px 16px;
+  background-color: var(--laranja-destaque);
+  color: var(--preto-principal);
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 0.9rem;
+}
+.navButtonHome {
+  background-color: transparent;
+  color: var(--cinza-claro);
+  border: 1px solid var(--cinza-claro);
+}
+
+.navButtonHome:hover {
+  background-color: var(--cinza-claro);
+  color: var(--preto-principal);
+}

@@ -1,0 +1,57 @@
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: var(--cinza-claro);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--cinza-texto);
+  margin-bottom: 2rem;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.ctaButtonPrimary,
+.ctaButtonSecondary {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.ctaButtonPrimary {
+  background-color: var(--laranja-destaque);
+  color: var(--preto-principal);
+}
+
+.ctaButtonSecondary {
+  background-color: transparent;
+  color: var(--cinza-claro);
+  border: 1px solid var(--cinza-claro);
+}
+
+.browseLink {
+  color: var(--laranja-destaque);
+  font-weight: 500;
+}

@@ -1,0 +1,21 @@
+.mediaContainer {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.mediaTitle {
+  font-size: 2rem; 
+  margin-bottom: 2rem;
+  color: var(--cinza-claro);
+  border-bottom: 2px solid var(--laranja-destaque);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem; 
+}

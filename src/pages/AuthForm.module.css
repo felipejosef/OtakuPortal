@@ -1,0 +1,52 @@
+.authContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  padding: 2rem;
+}
+
+.authForm {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  background-color: var(--preto-secundario);
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+.authForm h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--cinza-claro);
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--cinza-texto);
+}
+
+.authButton {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.redirectLink {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--cinza-texto);
+}
+
+.redirectLink a {
+  color: var(--laranja-destaque);
+  font-weight: 600;
+}
